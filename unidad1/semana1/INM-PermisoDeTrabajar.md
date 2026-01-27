@@ -1,71 +1,74 @@
 ---
 layout: default
-title: INM - Permiso de Trabajo para Extranjeros
-parent: Semana 1
-grand_parent: Unidad 1
+title: INM - Work Permit for Foreigns
+parent: Week 1
+grand_parent: Unit 1
 nav_order: 5
 ---
 
-# Instituto Nacional de Migración
+# National Institute of Migration
 
-## Obtención de permiso de trabajo para extranjeros residentes temporales en México
 
-Si eres extranjero residente temporal o temporal estudiante puedes solicitar permiso para trabajar en México.
+## Obtaining a work permit for foreign temporary residents in Mexico
 
-### Documentos necesarios
+If you are a foreign temporary resident or a temporary student resident, you may apply for a permit to work in Mexico.
 
-| **Documento requerido** | **Presentación** |
+
+### Required Documents
+
+| **Required Document** | **Format** |
 |-------------------------|------------------|
-| [Formato para solicitar trámite migratorio de estancia, llenado de manera electrónica a través de la página de internet, con firma autógrafa del promovente](https://www.inm.gob.mx/tramites/publico/estancia.html) | Original |
-| Tarjeta de residente temporal o de residente temporal estudiante vigente | Original |
-| Comprobante del pago de derechos que corresponda de conformidad con la Ley Federal de Derechos | Original |
-| Carta oferta de empleo en papel membretado de persona física o moral en la que se indique actividad a realizar, temporalidad requerida, lugar de trabajo y los datos de la constancia de inscripción del empleador debidamente actualizada | Original |
+| [Form to request a migratory stay procedure, completed electronically through the website, with the applicant’s handwritten signature](https://www.inm.gob.mx/tramites/publico/estancia.html) | Original |
+| Valid temporary resident card or temporary student resident card | Original |
+| Proof of payment of the corresponding fees in accordance with the Federal Law of Fees | Original |
+| Job offer letter on official letterhead from an individual or legal entity indicating the activity to be performed, the required duration, the workplace, and the details of the employer’s duly updated registration certificate | Original |
 
-**En caso de actividades independientes, deberá adjuntar:**
+**In the case of self-employed activities, the following must be attached:**
 
-- [Escrito bajo protesta de decir verdad](http://www.inm.gob.mx/static/vun_tramites/Escrito_para_trabajar_de_manera_independiente.pdf) en el que manifieste la ocupación a la que se dedicará y el lugar en el que desarrollará las actividades propias de su ocupación. Descargar y requisitar. **Original**
+- [Statement under oath](http://www.inm.gob.mx/static/vun_tramites/Escrito_para_trabajar_de_manera_independiente.pdf) stating the occupation to be carried out and the place where the activities related to said occupation will be performed. Download and complete. **Original**
 
-- Comprobante de la inscripción en el Registro Federal de Contribuyentes. **Copia**
+- Proof of registration with the Federal Taxpayers Registry (RFC). **Copy*
 
-- El residente temporal estudiante además de la tarjeta de residente, comprobante del pago de derechos y carta oferta de empleo, deberá presentar carta de conformidad de la institución educativa correspondiente. Lo anterior siempre y cuando, realice estudios de nivel superior, posgrado e investigación y la ocupación que pretenda desarrollar se encuentre relacionada con la materia de sus estudios. **Original**
+In addition to the resident card, proof of payment of fees, and job offer letter, the temporary student resident must submit a letter of consent from the corresponding educational institution. This applies only if the applicant is pursuing higher education, postgraduate, or research studies, and if the occupation they intend to carry out is related to their field of study. **Original**
 
-| **Documento requerido** | **Presentación** |
+| **Required Document** | **Format** |
 |-------------------------|------------------|
-| En el caso de mayores de quince y menores de dieciocho años de edad, adicionalmente deberán exhibir los permisos o autorizaciones previstos en la normatividad laboral | Original y Copia |
+| In the case of individuals over fifteen and under eighteen years of age, they must additionally submit the permits or authorizations provided for labor regulations | Original and Copy|
 
-**Nota:** Los trámites deberán presentarse solamente en original, y sus anexos, en copia simple. Si el interesado requiere que se le acuse recibo, deberá adjuntar una copia para ese efecto. (Artículo 15 A fracción I de la Ley Federal de Procedimiento Administrativo)
+**Note:** Applications must be submitted only in original form, and their attachments as simple copies. If the applicant requires an acknowledgment of receipt, they must attach an additional copy for that purpose. (Article 15 A, section I of the Federal Administrative Procedure Law)
 
-### Costos
+### Costs
 
-| **Tipo de residente** | **Costo** |
+| **Type of resident** | **Cost** |
 |----------------------|-----------|
-| A Residente Temporal | $4,001.00 mxn |
-| A Residente Temporal Estudiante | $4,001.00 mxn |
+| Temporary Resident| $4,001.00 mxn |
+| Temporary Student Resident| $4,001.00 mxn |
 
-| **Concepto** | **Monto** |
+| **Concept** | **Amount** |
 |--------------|-----------|
-| Por recepción, estudio y, en su caso, autorización de Permiso de trabajo | Monto variable |
+| For the receipt, review and where applicable, authorization of work permit| Variable amount|
 
-**Nota:** Para generar la línea de captura del pago correspondiente ingresa a la siguiente [liga](http://www.inm.gob.mx/gobmx/word/index.php/pago-de-derechos/).
+**Note:** To generate the payment reference number for the corresponding fee, please visit the following [link](http://www.inm.gob.mx/gobmx/word/index.php/pago-de-derechos/).
 
-La hoja de ayuda se deberá llenar atendiendo a las siguientes especificaciones:
+The payment form must be completed according to the following specifications:
 
-- Corroborar que corresponda con el tipo de trámite solicitado
+- Verify that it matches the type of procedure being requested.
 
-- Registrar exactamente los nombres y apellidos completos con los que se está identificando la persona extranjera en la solicitud de trámite. (Sin importar la cantidad de nombres y apellidos)
+- Enter the exact full first name(s) and last name(s) used by the foreign national in the application. (Regardless of the number of names or surnames.)
 
-- En caso de menores de edad, se deberá registrar el pago con los nombres y apellidos de los menores
+- If the applicant is a minor, the payment must be registered using the minor’s full name(s) and last name(s).
 
-- Se sugiere revisar exhaustivamente los recibos de pago que emitan las instituciones bancarias, a fin de que no medie error en los datos de identificación de la persona
+- It is recommended to carefully review the payment receipts issued by banking institutions to ensure there are no errors in the applicant’s identification details.
 
-### Opciones para realizar tu trámite
+### Options to complete your procedure
 
-**En línea:** Empieza tu solicitud en línea, imprime e ingresa de manera presencial.
+**Online:** Start your application online, print it, and then submit it in person
 
-**Presencial:** En la [oficina de atención a trámites del Instituto](http://www.inm.gob.mx/gobmx/word/index.php/horarios-y-oficinas/) que corresponda al domicilio del interesado. En caso de que la ubicación de la Oficina de Representación que le corresponda sea lejana, se sugiere contactar vía telefónica a ésta, solicitando informes por una oficina del INM más cercana a su domicilio.
+**In person:** At the [Institute’s service office](http://www.inm.gob.mx/gobmx/word/index.php/horarios-y-oficinas/) corresponding to the applicant’s place of residence. If the assigned Representation Office is far from your home, it is recommended to contact them by phone and ask about the nearest INM office.
 
-**Vía telefónica:** (orientación) 800 00 46264.
+**By phone:** (guidance) 800 00 46264.
 
 ---
 
-**Fuente:** [Gobierno de México - Instituto Nacional de Migración](https://www.gob.mx/tramites/ficha/permiso-a-extranjeros-residentes-temporales-y-temporales-estudiantes-para-trabajar-en-mexico/INM795)
+**Source:** [Government of Mexico - National Migration Institute](https://www.gob.mx/tramites/ficha/permiso-a-extranjeros-residentes-temporales-y-temporales-estudiantes-para-trabajar-en-mexico/INM795)
+
